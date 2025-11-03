@@ -1,0 +1,39 @@
+# .gitignore for ProductivityDashboard
+# Ignore build output
+bin/
+obj/
+.vs/*
+
+# Ignore user-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Ignore Visual Studio Code settings
+.vscode/
+
+# Ignore node modules and build artifacts for client
+productivitydashboard.client/node_modules/
+productivitydashboard.client/dist/
+
+# Ignore logs
+*.log
+
+# Ignore environment files
+.env
+.env.*
+
+# Ignore Docker artifacts
+**/.docker/
+**/Dockerfile*
+**/docker-compose*
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore package lock files
+productivitydashboard.client/package-lock.json
+productivitydashboard.client/pnpm-lock.yaml
+productivitydashboard.client/yarn.lock

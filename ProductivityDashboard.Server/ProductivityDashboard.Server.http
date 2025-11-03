@@ -1,0 +1,6 @@
+@ProductivityDashboard.Server_HostAddress = http://localhost:5069
+
+GET {{ProductivityDashboard.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
